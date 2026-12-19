@@ -9,8 +9,7 @@
   color-scheme: light dark;
 
   --bg: light-dark(#f7f7f5, #0f0f0e);
-  --card: light-dark(rgb(255 255 255 / 55%), rgb(23 23 22 / 55%)); /* translucent so the canvas backdrop shows through */
-  --card-solid: light-dark(#ffffff, #171716); /* for things that must stay opaque (photo frames) */
+  --card: transparent; /* fully clear so the canvas backdrop shows through sections */
   --ink: light-dark(#151515, #ededea);
   --ink-soft: light-dark(#4a4a45, #c4c4bf); /* body copy on cards; darker than --muted for AA contrast */
   --muted: light-dark(#82827c, #8f8f89); /* decoration only (icons, rules); NOT for text: 3.6:1 */
@@ -157,8 +156,6 @@ a {
 /* ------------------------- Surfaces ------------------------- */
 .card {
   background: var(--card);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 16px 18px;
@@ -287,7 +284,7 @@ a {
   color: var(--ink);
 }
 .seg button[aria-pressed="true"] {
-  background: var(--bg);
+  background: light-dark(rgb(0 0 0 / 5%), rgb(255 255 255 / 7%));
   color: var(--ink);
   box-shadow: inset 0 0 0 1px var(--line);
 }

@@ -30,8 +30,8 @@ const PALETTES: Record<"light" | "dark", Palette> = {
     ship: "#d99a1f",
     enemyShot: "#6f90f2",
     shipShot: "#d99a1f",
-    starAlpha: 0.55,
-    spriteAlpha: 0.85,
+    starAlpha: 0.7,
+    spriteAlpha: 1,
   },
   light: {
     star: "#151515",
@@ -39,8 +39,8 @@ const PALETTES: Record<"light" | "dark", Palette> = {
     ship: "#8a5d00",
     enemyShot: "#3451b2",
     shipShot: "#8a5d00",
-    starAlpha: 0.28,
-    spriteAlpha: 0.45,
+    starAlpha: 0.4,
+    spriteAlpha: 0.8,
   },
 };
 
