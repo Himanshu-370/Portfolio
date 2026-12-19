@@ -64,7 +64,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
+  background: transparent; /* html paints --bg so the fixed canvas backdrop shows through */
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 15px;
