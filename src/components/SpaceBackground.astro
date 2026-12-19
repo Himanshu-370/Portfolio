@@ -1,0 +1,21 @@
+---
+// Fixed, decorative pixel-invaders backdrop. Sits behind all content; ignored by assistive tech.
+---
+
+<canvas class="space-bg" data-space-bg aria-hidden="true"></canvas>
+
+<script>
+  import "@/scripts/space-bg";
+</script>
+
+<style>
+  .space-bg {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100lvh;
+    z-index: -1;
+    pointer-events: none;
+  }
+</style>

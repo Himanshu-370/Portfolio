@@ -3,6 +3,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/jetbrains-mono";
 import "@/styles/global.css";
 import { profile } from "@/data/profile";
+import SpaceBackground from "@/components/SpaceBackground.astro";
 
 interface Props {
   title: string;
@@ -62,6 +63,7 @@ const ogImage = new URL("/og.png", site).href;
     <meta name="twitter:image" content={ogImage} />
   </head>
   <body>
+    <SpaceBackground />
     <a class="skip-link" href="#main">Skip to content</a>
     <slot name="header" />
     <main id="main">
