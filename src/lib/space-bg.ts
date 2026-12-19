@@ -20,7 +20,7 @@ export const SHIP_SPRITE: readonly string[] = [
 ];
 
 /** CSS pixels per sprite pixel. */
-export const INVADER_SCALE = 2;
+export const INVADER_SCALE = 3;
 export const SHIP_SCALE = 3;
 
 export interface Star {
@@ -72,7 +72,7 @@ export function densities(w: number, h: number) {
   const area = w * h;
   return {
     stars: Math.round(clamp(area / 9000, 24, 140)),
-    invaders: Math.round(clamp(area / 180000, 2, 8)),
+    invaders: Math.round(clamp(area / 130000, 3, 9)),
   };
 }
 

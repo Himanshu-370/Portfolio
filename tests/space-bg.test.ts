@@ -9,8 +9,8 @@ const seeded = (seed = 1) => () => {
 describe("densities", () => {
   it("keeps small screens light and caps large ones", () => {
     expect(densities(320, 480).stars).toBeLessThan(densities(1920, 1080).stars);
-    expect(densities(8000, 8000)).toEqual({ stars: 140, invaders: 8 });
-    expect(densities(100, 100).invaders).toBe(2);
+    expect(densities(8000, 8000)).toEqual({ stars: 140, invaders: 9 });
+    expect(densities(100, 100).invaders).toBe(3);
   });
 });
 
